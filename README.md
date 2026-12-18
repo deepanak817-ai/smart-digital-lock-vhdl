@@ -10,7 +10,8 @@ To design and simulate a 4-digit smart digital lock using a Finite State Machine
 - Unlock and alarm outputs
 
 ## FSM States
-IDLE -> D1 -> D2 -> D3 -> UNLOCKED
+ IDLE -> D1 -> D2 -> D3 -> UNLOCKED
+
 Wrong attempts -> ALARM_ST (after 3 wrong attempts)
 
 ## Inputs / Outputs
